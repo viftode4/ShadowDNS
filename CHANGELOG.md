@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.28.1](https://github.com/chenwei791129/ShadowDNS/compare/v0.28.0...v0.28.1) (2026-12-24)
+
+
+### Bug Fixes
+
+* **alias:** serve CNAMEs at _names from backup zone files ([#107](https://github.com/chenwei791129/ShadowDNS/issues/107)) ([6b228b6](https://github.com/chenwei791129/ShadowDNS/commit/6b228b68e9de8b664a65c9de8bb155a82629c695))
+* **config:** apply logging{} from included files ([#105](https://github.com/chenwei791129/ShadowDNS/issues/105)) ([c6ea0a5](https://github.com/chenwei791129/ShadowDNS/commit/c6ea0a5ccb9e595a879e9752ee05d165e0495e51))
+* **config:** keep broken exclusions from admitting clients ([#95](https://github.com/chenwei791129/ShadowDNS/issues/95)) ([2882e7f](https://github.com/chenwei791129/ShadowDNS/commit/2882e7f176a019752b86c715614ceb49e0b56650))
+* **config:** match BIND's address match lists ([#103](https://github.com/chenwei791129/ShadowDNS/issues/103)) ([fb3d232](https://github.com/chenwei791129/ShadowDNS/commit/fb3d23275584d87957c13902476ce3a7e98cf129))
+* **prune-backup:** keep records that other zones still need ([#100](https://github.com/chenwei791129/ShadowDNS/issues/100)) ([c672b5f](https://github.com/chenwei791129/ShadowDNS/commit/c672b5ff1c3e5f49effb88aa59b9455d877f8da4))
+* **server:** answer with wildcard overrides from backup zones ([#96](https://github.com/chenwei791129/ShadowDNS/issues/96)) ([d2b21f5](https://github.com/chenwei791129/ShadowDNS/commit/d2b21f590610b10b5911b5542df66675fb65274b))
+* **server:** keep wildcards from answering for existing names ([#99](https://github.com/chenwei791129/ShadowDNS/issues/99)) ([b8c5cca](https://github.com/chenwei791129/ShadowDNS/commit/b8c5cca70ced079185944323d893dbe2e762baff))
+* **server:** reload zones when an included file changes ([#97](https://github.com/chenwei791129/ShadowDNS/issues/97)) ([872b5fc](https://github.com/chenwei791129/ShadowDNS/commit/872b5fc990162a2db2c36af1c2a99210a09a1e99))
+* **transfer:** include backup overrides without a root record in AXFR ([#93](https://github.com/chenwei791129/ShadowDNS/issues/93)) ([d00282c](https://github.com/chenwei791129/ShadowDNS/commit/d00282c3a2add4274655a21f8881a615895a78b7))
+* **transfer:** split AXFR over several DNS messages ([#92](https://github.com/chenwei791129/ShadowDNS/issues/92)) ([43ba872](https://github.com/chenwei791129/ShadowDNS/commit/43ba872d574c258c23f2026852ea700525d22326))
+
 ## [0.28.0](https://github.com/chenwei791129/ShadowDNS/compare/v0.27.1...v0.28.0) (2026-12-23)
 
 
